@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T00:50:46.855403Z",
+  "updatedAt": "2026-11-23T00:50:51.660578Z",
   "sermon": {
     "sermonId": "s-2026-11-22-1cor3a",
     "date": "2026년 11월 22일 주일",
@@ -681,6 +681,13 @@
     "sunday_pm": {
       "videos": [
         {
+          "youtubeId": "26RchyOyWVY",
+          "title": "주일저녁예배 26.11.22",
+          "date": "2026-11-22",
+          "preacher": "이수재 목사",
+          "scripture": ""
+        },
+        {
           "youtubeId": "EIliHaorFdA",
           "title": "주일저녁예배 26.11.08",
           "date": "2026-11-08",
@@ -766,7 +773,7 @@
         }
       ],
       "shorts": [],
-      "updatedAt": "2026-11-09T05:07:44.486931Z"
+      "updatedAt": "2026-11-23T00:50:51.660578Z"
     }
   },
   "archive": [
