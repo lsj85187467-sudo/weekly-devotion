@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T00:50:51.660578Z",
+  "updatedAt": "2026-11-30T00:33:14.103903Z",
   "sermon": {
     "sermonId": "s-2026-11-22-1cor3a",
     "date": "2026년 11월 22일 주일",
@@ -681,6 +681,13 @@
     "sunday_pm": {
       "videos": [
         {
+          "youtubeId": "P3Kf8aJ5cQ8",
+          "title": "제8차 말씀과기도축제 「요나와 함께하는 5일의 기적」 1일차",
+          "date": "2026-11-29",
+          "preacher": "이수재 목사",
+          "scripture": "요나 1:1-4"
+        },
+        {
           "youtubeId": "26RchyOyWVY",
           "title": "주일저녁예배 26.11.22",
           "date": "2026-11-22",
@@ -773,7 +780,7 @@
         }
       ],
       "shorts": [],
-      "updatedAt": "2026-11-23T00:50:51.660578Z"
+      "updatedAt": "2026-11-30T00:33:14.103903Z"
     }
   },
   "archive": [
