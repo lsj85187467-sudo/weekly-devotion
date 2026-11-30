@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:39:48.113602Z",
+  "updatedAt": "2026-11-30T00:40:12.116467Z",
   "sermon": {
     "sermonId": "s-2026-11-29-1cor3b",
     "date": "2026년 11월 29일 주일",
@@ -167,6 +167,13 @@
     "wednesday": {
       "videos": [
         {
+          "youtubeId": "2gIaLIeZNI8",
+          "title": "수요예배 26.11.25",
+          "date": "2026-11-25",
+          "preacher": "이수재 목사",
+          "scripture": "여호수아 13장 강해"
+        },
+        {
           "youtubeId": "AqwY9HLKZT4",
           "title": "수요예배 26.11.18",
           "date": "2026-11-18",
@@ -266,7 +273,7 @@
         }
       ],
       "shorts": [],
-      "updatedAt": "2026-11-23T00:46:59.704499Z"
+      "updatedAt": "2026-11-30T00:40:12.116467Z"
     },
     "friday": {
       "videos": [
