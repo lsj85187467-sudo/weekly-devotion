@@ -1,7 +1,7 @@
 // 이 파일은 관리자 편집 시 자동 생성됩니다. 수동 편집 금지.
 // content.json과 동일한 데이터를 인라인 script로 담아 fetch 실패(안드로이드 카톡 인앱 등) 상황에서도 앱이 정상 렌더되게 합니다.
 window.__CONTENT__ = {
-  "updatedAt": "2026-12-22T01:12:15.066727Z",
+  "updatedAt": "2026-12-22T01:14:50.221477Z",
   "sermon": {
     "sermonId": "s-2026-12-06-1cor3c",
     "date": "2026년 12월 6일 주일",
@@ -176,6 +176,13 @@ window.__CONTENT__ = {
     "wednesday": {
       "videos": [
         {
+          "youtubeId": "xLrdtoIhi7E",
+          "title": "수요예배 26.12.16",
+          "date": "2026-12-16",
+          "preacher": "박찬일 선교사",
+          "scripture": "여호수아 15장 강해"
+        },
+        {
           "youtubeId": "uk4Cwv0nmec",
           "title": "수요예배 26.12.02",
           "date": "2026-12-02",
@@ -289,10 +296,17 @@ window.__CONTENT__ = {
         }
       ],
       "shorts": [],
-      "updatedAt": "2026-12-07T01:57:23.524824Z"
+      "updatedAt": "2026-12-22T01:14:50.221477Z"
     },
     "friday": {
       "videos": [
+        {
+          "youtubeId": "vFrvHV4zB2E",
+          "title": "금요기도회 26.12.18",
+          "date": "2026-12-18",
+          "preacher": "이수재 목사",
+          "scripture": ""
+        },
         {
           "youtubeId": "UubTFfVRkjo",
           "title": "금요기도회 26.12.04 (다윗의 신관 5 - 신실하신 하나님)",
@@ -351,7 +365,7 @@ window.__CONTENT__ = {
         }
       ],
       "shorts": [],
-      "updatedAt": "2026-12-07T01:57:22.036456Z"
+      "updatedAt": "2026-12-22T01:14:50.221477Z"
     },
     "wpf": {
       "videos": [
