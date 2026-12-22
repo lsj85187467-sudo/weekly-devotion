@@ -1,7 +1,7 @@
 // 이 파일은 관리자 편집 시 자동 생성됩니다. 수동 편집 금지.
 // content.json과 동일한 데이터를 인라인 script로 담아 fetch 실패(안드로이드 카톡 인앱 등) 상황에서도 앱이 정상 렌더되게 합니다.
 window.__CONTENT__ = {
-  "updatedAt": "2026-12-22T01:16:47.404480Z",
+  "updatedAt": "2026-12-22T01:21:02.954176Z",
   "sermon": {
     "sermonId": "s-2026-12-06-1cor3c",
     "date": "2026년 12월 6일 주일",
@@ -302,7 +302,7 @@ window.__CONTENT__ = {
       "videos": [
         {
           "youtubeId": "vFrvHV4zB2E",
-          "title": "금요기도회 26.12.18",
+          "title": "금요기도회 26.12.18 (다윗의 신관 6)",
           "date": "2026-12-18",
           "preacher": "이수재 목사",
           "scripture": ""
@@ -365,7 +365,7 @@ window.__CONTENT__ = {
         }
       ],
       "shorts": [],
-      "updatedAt": "2026-12-22T01:14:50.221477Z"
+      "updatedAt": "2026-12-22T01:21:02.954176Z"
     },
     "wpf": {
       "videos": [
@@ -733,14 +733,14 @@ window.__CONTENT__ = {
       "videos": [
         {
           "youtubeId": "2tnyrH6pVJ4",
-          "title": "제8차 말씀과기도축제 「요나와 함께하는 5일의 기적」 26.12.20",
+          "title": "제8차 말씀과기도축제 「요나와 함께하는 5일의 기적」 4일차",
           "date": "2026-12-20",
           "preacher": "이수재 목사",
-          "scripture": ""
+          "scripture": "요나 3:1-10"
         },
         {
           "youtubeId": "_o3KN0Cgrjc",
-          "title": "제8차 말씀과기도축제 「요나와 함께하는 5일의 기적」 26.12.13",
+          "title": "제8차 말씀과기도축제 「요나와 함께하는 5일의 기적」 3일차",
           "date": "2026-12-13",
           "preacher": "이수재 목사",
           "scripture": ""
@@ -852,7 +852,7 @@ window.__CONTENT__ = {
         }
       ],
       "shorts": [],
-      "updatedAt": "2026-12-22T01:16:47.404480Z"
+      "updatedAt": "2026-12-22T01:21:02.954176Z"
     }
   },
   "archive": [
