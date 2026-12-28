@@ -1,7 +1,7 @@
 // 이 파일은 관리자 편집 시 자동 생성됩니다. 수동 편집 금지.
 // content.json과 동일한 데이터를 인라인 script로 담아 fetch 실패(안드로이드 카톡 인앱 등) 상황에서도 앱이 정상 렌더되게 합니다.
 window.__CONTENT__ = {
-  "updatedAt": "2026-12-28T04:18:17.425287Z",
+  "updatedAt": "2026-12-28T05:19:35.717798Z",
   "sermon": {
     "sermonId": "s-2026-12-13-1cor4a",
     "date": "2026년 12월 13일 주일",
@@ -183,6 +183,13 @@ window.__CONTENT__ = {
     "wednesday": {
       "videos": [
         {
+          "youtubeId": "ZhpWJvn4qKg",
+          "title": "수요예배 26.12.23",
+          "date": "2026-12-23",
+          "preacher": "박찬일 선교사",
+          "scripture": "누가복음 24장"
+        },
+        {
           "youtubeId": "xLrdtoIhi7E",
           "title": "수요예배 26.12.16",
           "date": "2026-12-16",
@@ -310,7 +317,7 @@ window.__CONTENT__ = {
         }
       ],
       "shorts": [],
-      "updatedAt": "2026-12-22T02:09:02.656778Z"
+      "updatedAt": "2026-12-28T05:19:35.717798Z"
     },
     "friday": {
       "videos": [
