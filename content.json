@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:14:11.060098Z",
+  "updatedAt": "2026-12-29T02:09:03.632238Z",
   "sermon": {
     "sermonId": "s-2026-12-27-1cor4b",
     "date": "2026년 12월 27일 주일",
@@ -902,6 +902,12 @@
     }
   },
   "shorts": [
+    {
+      "youtubeId": "bYe7cZrhibE",
+      "title": "누가 운전대를 잡고 있나",
+      "date": "2026-07-19",
+      "source": "주일오전예배 「누가 운전대를 잡고 있나」"
+    },
     {
       "youtubeId": "8XOumhZisx0",
       "title": "의자 앉기 게임의 반전",

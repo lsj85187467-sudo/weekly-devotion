@@ -1,7 +1,7 @@
 // 이 파일은 관리자 편집 시 자동 생성됩니다. 수동 편집 금지.
 // content.json과 동일한 데이터를 인라인 script로 담아 fetch 실패(안드로이드 카톡 인앱 등) 상황에서도 앱이 정상 렌더되게 합니다.
 window.__CONTENT__ = {
-  "updatedAt": "2026-12-28T08:14:11.060098Z",
+  "updatedAt": "2026-12-29T02:09:03.632238Z",
   "sermon": {
     "sermonId": "s-2026-12-27-1cor4b",
     "date": "2026년 12월 27일 주일",
@@ -904,6 +904,12 @@ window.__CONTENT__ = {
     }
   },
   "shorts": [
+    {
+      "youtubeId": "bYe7cZrhibE",
+      "title": "누가 운전대를 잡고 있나",
+      "date": "2026-07-19",
+      "source": "주일오전예배 「누가 운전대를 잡고 있나」"
+    },
     {
       "youtubeId": "8XOumhZisx0",
       "title": "의자 앉기 게임의 반전",
